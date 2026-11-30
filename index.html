@@ -8046,6 +8046,276 @@ body.ltr .hero-copy h1.hero-title-v44{font-size:clamp(2.45rem,4.15vw,4.65rem)!im
 }
 </style>
 
+<style>
+/* ===== V4.2 — premium academic timeline cards ===== */
+#education.academic-path-v45{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(31,93,99,.055),transparent 28%),
+    radial-gradient(circle at 88% 76%,rgba(206,155,66,.055),transparent 25%),
+    var(--paper);
+}
+#education .ap45-head{margin-bottom:52px;}
+#education .ap45-subtitle{max-width:720px;}
+
+#education .ap45-timeline{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-rows:repeat(4,auto);
+  column-gap:112px;
+  row-gap:18px;
+  padding:18px 0 30px;
+}
+#education .ap45-line{
+  top:14px;
+  bottom:14px;
+  width:2px;
+  background:rgba(31,93,99,.11);
+  overflow:visible;
+}
+#education .ap45-line::before,
+#education .ap45-line::after{
+  content:"";
+  position:absolute;
+  left:50%;
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--paper);
+  border:2px solid rgba(31,93,99,.34);
+  transform:translateX(-50%);
+}
+#education .ap45-line::before{top:-5px;}
+#education .ap45-line::after{bottom:-5px;}
+#education .ap45-line span{
+  width:2px;
+  border-radius:999px;
+  background:linear-gradient(180deg,#1f5d63 0%,#79a6a4 52%,#c8a35b 100%);
+  box-shadow:0 0 18px rgba(31,93,99,.18);
+  animation:none;
+  transform:scaleY(0);
+}
+#education .ap45-timeline.reveal.in .ap45-line span{
+  animation:ap45PremiumLine 1.65s cubic-bezier(.22,.8,.25,1) .05s both;
+}
+
+#education .ap45-card{
+  width:100%;
+  max-width:none;
+  height:auto;
+  min-height:218px;
+  margin:0!important;
+  padding:28px 30px 30px;
+  border:1px solid rgba(31,93,99,.12);
+  border-radius:26px;
+  background:
+    linear-gradient(145deg,rgba(255,255,255,.98),rgba(250,248,242,.88));
+  box-shadow:0 18px 42px rgba(15,23,24,.07),inset 0 1px 0 rgba(255,255,255,.9);
+  overflow:visible;
+  isolation:isolate;
+  justify-content:flex-start;
+  opacity:0;
+  animation:none!important;
+  transform:translateX(44px) scale(.985);
+  transition:transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s ease,border-color .38s ease;
+}
+#education .ap45-card::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  border-radius:inherit;
+  background:
+    linear-gradient(90deg,rgba(31,93,99,.10),transparent 34%) top/100% 3px no-repeat,
+    radial-gradient(circle at 92% 10%,rgba(31,93,99,.055),transparent 29%);
+  opacity:.9;
+  pointer-events:none;
+}
+#education .ap45-card-1{grid-column:1;grid-row:1;justify-self:end;}
+#education .ap45-card-2{grid-column:2;grid-row:2;justify-self:start;transform:translateX(-44px) scale(.985);}
+#education .ap45-card-3{grid-column:1;grid-row:3;justify-self:end;}
+#education .ap45-card-4{grid-column:2;grid-row:4;justify-self:start;transform:translateX(-44px) scale(.985);}
+#education .ap45-timeline.reveal.in .ap45-card{
+  animation:ap45PremiumCard .72s cubic-bezier(.18,.84,.28,1) both!important;
+}
+#education .ap45-timeline.reveal.in .ap45-card-1{animation-delay:.12s!important;}
+#education .ap45-timeline.reveal.in .ap45-card-2{animation-delay:.32s!important;}
+#education .ap45-timeline.reveal.in .ap45-card-3{animation-delay:.52s!important;}
+#education .ap45-timeline.reveal.in .ap45-card-4{animation-delay:.72s!important;}
+#education .ap45-card:hover{
+  transform:translateY(-8px)!important;
+  border-color:rgba(31,93,99,.28);
+  box-shadow:0 26px 62px rgba(15,23,24,.12),0 0 0 1px rgba(31,93,99,.04);
+}
+
+#education .ap45-card-top{
+  margin-bottom:20px;
+  padding-bottom:16px;
+  border-bottom:1px solid rgba(15,23,24,.075);
+}
+#education .ap45-no{
+  color:rgba(31,93,99,.22);
+  font-size:2.65rem;
+  font-weight:800;
+  letter-spacing:-.08em;
+  transition:color .3s ease,transform .3s ease;
+}
+#education .ap45-card:hover .ap45-no{color:rgba(31,93,99,.48);transform:translateY(-2px);}
+#education .ap45-date{
+  padding:8px 13px;
+  border-color:rgba(31,93,99,.14);
+  background:#f2f7f5;
+  color:#2b6265;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9);
+}
+#education .ap45-org{
+  margin-bottom:9px;
+  color:#2e6a6c;
+  font-size:.78rem;
+  letter-spacing:.01em;
+}
+#education .ap45-card h3,
+#education .ap45-card-3 h3{
+  max-width:92%;
+  margin-bottom:12px;
+  color:#111b1b;
+  font-size:clamp(1.38rem,1.75vw,1.92rem);
+  line-height:1.22;
+  letter-spacing:-.025em;
+}
+#education .ap45-card p,
+#education .ap45-card-2 p{
+  max-width:94%;
+  color:#66716e;
+  font-size:.88rem;
+  line-height:1.8;
+}
+
+#education .ap45-card::after{
+  top:50%;
+  width:57px;
+  height:2px;
+  background:linear-gradient(90deg,rgba(31,93,99,.12),rgba(31,93,99,.52));
+}
+#education .ap45-card-1::after,
+#education .ap45-card-3::after{left:-58px;}
+#education .ap45-card-2::after,
+#education .ap45-card-4::after{right:-58px;left:auto;}
+#education .ap45-node{
+  width:16px;
+  height:16px;
+  border:3px solid #2b6d70;
+  background:#fbf8f2;
+  box-shadow:0 0 0 6px rgba(31,93,99,.08),0 7px 18px rgba(31,93,99,.16);
+  opacity:0;
+  transition:transform .32s ease,background .32s ease,box-shadow .32s ease;
+}
+#education .ap45-card-1 .ap45-node,
+#education .ap45-card-3 .ap45-node{left:-65px;}
+#education .ap45-card-2 .ap45-node,
+#education .ap45-card-4 .ap45-node{right:-65px;left:auto;}
+#education .ap45-timeline.reveal.in .ap45-card-1 .ap45-node{animation:ap45NodePop .42s ease .46s both;}
+#education .ap45-timeline.reveal.in .ap45-card-2 .ap45-node{animation:ap45NodePop .42s ease .66s both;}
+#education .ap45-timeline.reveal.in .ap45-card-3 .ap45-node{animation:ap45NodePop .42s ease .86s both;}
+#education .ap45-timeline.reveal.in .ap45-card-4 .ap45-node{animation:ap45NodePop .42s ease 1.06s both;}
+#education .ap45-card:hover .ap45-node{
+  background:#2b6d70;
+  transform:translateY(-50%) scale(1.16);
+  box-shadow:0 0 0 8px rgba(31,93,99,.09),0 8px 22px rgba(31,93,99,.24);
+}
+
+#education .ap45-credentials{
+  margin-top:48px;
+  padding-top:28px;
+  border-top-color:rgba(31,93,99,.14);
+}
+#education .ap45-credentials-head{margin-bottom:16px;color:#3e6665;}
+#education .ap45-credentials-grid{gap:12px;}
+#education .ap45-credentials-grid article{
+  min-height:118px;
+  padding:18px 20px 20px;
+  border-color:rgba(31,93,99,.11);
+  border-radius:18px;
+  background:rgba(255,255,255,.52);
+  box-shadow:0 10px 24px rgba(15,23,24,.035);
+  opacity:0;
+  transform:translateY(18px);
+}
+#education .ap45-credentials.reveal.in article{animation:ap45CredentialIn .55s ease both;}
+#education .ap45-credentials.reveal.in article:nth-child(1){animation-delay:.08s;}
+#education .ap45-credentials.reveal.in article:nth-child(2){animation-delay:.16s;}
+#education .ap45-credentials.reveal.in article:nth-child(3){animation-delay:.24s;}
+#education .ap45-credentials.reveal.in article:nth-child(4){animation-delay:.32s;}
+#education .ap45-credentials-grid article:hover{
+  transform:translateY(-5px);
+  border-color:rgba(31,93,99,.24);
+  background:#fff;
+  box-shadow:0 18px 38px rgba(15,23,24,.08);
+}
+#education .ap45-cred-no{color:#6e9693;font-weight:800;}
+#education .ap45-credentials-grid h4{color:#303e3c;font-size:.86rem;line-height:1.65;}
+
+@keyframes ap45PremiumLine{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes ap45PremiumCard{to{opacity:1;transform:translateX(0) scale(1)}}
+@keyframes ap45NodePop{0%{opacity:0;transform:translateY(-50%) scale(.3)}70%{opacity:1;transform:translateY(-50%) scale(1.22)}100%{opacity:1;transform:translateY(-50%) scale(1)}}
+@keyframes ap45CredentialIn{to{opacity:1;transform:translateY(0)}}
+
+@media(max-width:960px){
+  #education .ap45-head{margin-bottom:34px;}
+  #education .ap45-timeline{
+    grid-template-columns:1fr;
+    grid-template-rows:auto;
+    gap:18px;
+    padding-inline-start:50px;
+  }
+  body:not(.ltr) #education .ap45-timeline{padding-inline-start:0;padding-inline-end:50px;}
+  #education .ap45-line{left:23px;right:auto;}
+  body:not(.ltr) #education .ap45-line{left:auto;right:23px;}
+  #education .ap45-card-1,
+  #education .ap45-card-2,
+  #education .ap45-card-3,
+  #education .ap45-card-4{
+    grid-column:1;
+    grid-row:auto;
+    justify-self:stretch;
+    min-height:0;
+    transform:translateY(24px) scale(.99);
+  }
+  #education .ap45-card::after{left:-28px!important;right:auto!important;width:27px;}
+  body:not(.ltr) #education .ap45-card::after{left:auto!important;right:-28px!important;}
+  #education .ap45-card .ap45-node{left:-36px!important;right:auto!important;}
+  body:not(.ltr) #education .ap45-card .ap45-node{left:auto!important;right:-36px!important;}
+  #education .ap45-timeline.reveal.in .ap45-card{animation-name:ap45PremiumCardMobile!important;}
+}
+@keyframes ap45PremiumCardMobile{to{opacity:1;transform:translateY(0) scale(1)}}
+
+@media(max-width:620px){
+  #education.academic-path-v45{padding-top:68px!important;padding-bottom:72px!important;}
+  #education .ap45-timeline{padding-inline-start:38px!important;gap:14px;}
+  body:not(.ltr) #education .ap45-timeline{padding-inline-start:0!important;padding-inline-end:38px!important;}
+  #education .ap45-line{left:16px;}
+  body:not(.ltr) #education .ap45-line{left:auto;right:16px;}
+  #education .ap45-card{padding:20px 19px 22px!important;border-radius:19px!important;}
+  #education .ap45-card-top{margin-bottom:16px;padding-bottom:13px;}
+  #education .ap45-no{font-size:2rem;}
+  #education .ap45-card h3,#education .ap45-card-3 h3{max-width:100%;font-size:1.25rem!important;}
+  #education .ap45-card p,#education .ap45-card-2 p{max-width:100%;font-size:.82rem!important;}
+  #education .ap45-card::after{left:-23px!important;width:22px!important;}
+  body:not(.ltr) #education .ap45-card::after{left:auto!important;right:-23px!important;}
+  #education .ap45-card .ap45-node{left:-30px!important;right:auto!important;width:14px;height:14px;}
+  body:not(.ltr) #education .ap45-card .ap45-node{left:auto!important;right:-30px!important;}
+  #education .ap45-credentials-grid{grid-template-columns:1fr;}
+  #education .ap45-credentials-grid article{min-height:94px;}
+}
+
+@media(prefers-reduced-motion:reduce){
+  #education .ap45-line span,
+  #education .ap45-card,
+  #education .ap45-node,
+  #education .ap45-credentials-grid article{animation:none!important;opacity:1!important;transform:none!important;}
+}
+</style>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
