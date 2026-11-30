@@ -33,6 +33,11 @@ jobs:
         with:
           path: '.'
 
+      # GitHub's artifact API can take a few seconds to expose a freshly
+      # finalized Pages artifact to the deployment action.
+      - name: Wait for artifact registration
+        run: sleep 12
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
