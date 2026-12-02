@@ -1,3 +1,42 @@
-# Abdelmalek Portfolio
+# عبد الملك عادل أحمد | Abdelmalek Adel Ahmed
 
-Personal portfolio website for Abdelmalek Adel Ahmed.
+**معلم لغة عربية وخط عربي للناطقين بغيرها، ومطوّر محتوى ومناهج وتجارب تعليمية رقمية.**
+
+[زيارة الموقع الشخصي](https://arabicwithabdelmalek-cpu.github.io/abdelmalek-portfolio/)
+
+## عن المشروع
+
+موقع شخصي ثنائي اللغة يعرض الخبرة المهنية والأكاديمية، ونماذج من مشروعات تعليم العربية، وتصميم المحتوى، والتقنية التعليمية.
+
+## ما يقدمه الموقع
+
+- نبذة مهنية ومسار أكاديمي واضح.
+- نماذج مختارة من المشروعات التعليمية والرقمية.
+- أعمال في تعليم العربية للناطقين بغيرها والخط العربي.
+- نسخة قابلة للتنزيل من السيرة الذاتية.
+- واجهة عربية وإنجليزية متجاوبة مع الهاتف والحاسوب.
+- بيانات وصفية محسنة للمشاركة ومحركات البحث.
+
+## التقنيات
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## بنية المشروع
+
+- `index.html`: الموقع الكامل والواجهة التفاعلية.
+- `assets/`: الصور والأعمال والسيرة الذاتية والأيقونات.
+- `robots.txt` و`sitemap.xml`: إعدادات الفهرسة.
+- `.github/`: إعدادات النشر وسير العمل.
+
+## الهدف
+
+تقديم ملف مهني موحّد يجمع بين تعليم العربية، وتصميم المناهج والمحتوى، وتطوير أدوات تعليمية رقمية قابلة للاستخدام الفعلي.
+
+---
+
+**Arabic language and calligraphy teacher for non-native speakers, educational content developer, and EdTech builder.**
+
+[View the live portfolio](https://arabicwithabdelmalek-cpu.github.io/abdelmalek-portfolio/)
